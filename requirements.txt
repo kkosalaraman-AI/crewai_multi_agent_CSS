@@ -1,0 +1,9 @@
+crewai==1.15.56
+crewai-tools==1.15.56
+faiss-cpu==1.16.1
+gspread==6.2.1
+langchain-community==0.4.2
+langchain-openai==1.8.11
+langchain-text-splitters==1.2.0
+pypdf==7.4.2
+python-dotenv==1.2.5
